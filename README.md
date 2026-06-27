@@ -1,4 +1,4 @@
-# 🩸 AI-Powered Real-Time Computer Vision System
+# 🤖 AI-Powered Real-Time Computer Vision System
 
 An AI-powered real-time computer vision application developed using **Python**, **OpenCV**, **TensorFlow**, **MediaPipe**, and **YOLOv8**. The system combines multiple computer vision and deep learning modules into a single application capable of performing real-time analysis through a webcam.
 
