@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+venv/
+hand_env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python cache
+.pytest_cache/
+.mypy_cache/
+
+# Environment Variables
+.env
+
+# Model Checkpoints (optional - if large)
+*.ckpt
+*.weights
+
+# Logs
+*.log
+
+# Build
+build/
+dist/
+*.spec
+
+# Large datasets
+datasets/
+
+# Temporary files
+temp/
+tmp/
+
