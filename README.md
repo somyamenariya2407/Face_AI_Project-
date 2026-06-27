@@ -30,16 +30,6 @@ The project is designed in a modular way, allowing each feature to run independe
 - Uses a custom-trained CNN model
 - Provides live prediction with confidence scores
 
-### 😊 Emotion Recognition
-- Detects facial emotions in real time
-- Recognizes multiple emotions such as:
-  - Happy
-  - Sad
-  - Angry
-  - Surprise
-  - Neutral
-- Built using TensorFlow deep learning models
-
 ### ✋ Hand Gesture Recognition
 - Tracks hand landmarks using MediaPipe
 - Detects finger positions
@@ -145,10 +135,6 @@ python src/mask_detection.py
 ```
 
 ```bash
-python src/face_emotion.py
-```
-
-```bash
 python src/hand_gesture.py
 ```
 
@@ -173,7 +159,6 @@ Example outputs include:
 - Face Attendance System
 - Multiple Face Recognition
 - Gesture-based Computer Control
-- Emotion Analytics Dashboard
 - GPU Optimization
 - Mobile Deployment
 
@@ -186,13 +171,5 @@ This project is developed for educational and learning purposes.
 # 👨‍💻 Author
 
 **Somya Menariya**
-
-B.Tech Computer Science Engineering
-
-Interested in:
-- Artificial Intelligence
-- Machine Learning
-- Computer Vision
-- Full Stack Development
 
 If you found this project useful, consider giving it a ⭐ on GitHub.
